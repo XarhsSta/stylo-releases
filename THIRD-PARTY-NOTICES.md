@@ -1620,8 +1620,11 @@ packages (including the KaTeX fonts), 422 Rust crates (100 of them for Linux and
 ## Linux
 
 The Linux packages have the JavaScript packages and most of the Rust crates above, and also these. The
-AppImage carries system libraries of Ubuntu too (WebKitGTK, GTK and what they need), which are not listed
-here; the copyright files of most of them are inside it, in `usr/share/doc`.
+AppImage carries system libraries of Ubuntu too (WebKitGTK, GTK and what they need), many of them under the
+LGPL. Their versions differ from release to release, so they are not listed here: each release after 1.1.0 has
+a file beside its AppImage, `Stylo_X.Y.Z_amd64.AppImage.notices.txt`, with the version, the source, the
+copyright and the licence texts of each. The copyright files of most of them are also inside the AppImage, in
+`usr/share/doc`.
 
 - **async-broadcast** 0.7.2 — MIT OR Apache-2.0
   - Copyright 2020 Yoshua Wuyts
