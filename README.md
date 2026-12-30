@@ -1,10 +1,10 @@
 # Stylo
 
-**Stylo** is a free, lightweight markdown editor for Windows, with a beta for Linux. You write plain
-`.md` files with a live preview next to them, or in a clean writing view that hides the markdown
-symbols. It has a Files column for a folder of notes, links between notes, math, diagrams, light and
-dark themes, a short guide to writing markdown, and export to PDF, Word and HTML. No account, no
-cloud, no telemetry.
+**Stylo** is a free, lightweight markdown editor for Windows, with betas for Linux and Android. You
+write plain `.md` files with a live preview next to them, or in a clean writing view that hides the
+markdown symbols. It has a Files column for a folder of notes, links between notes, math, diagrams,
+light and dark themes, a short guide to writing markdown, and export to PDF, Word and HTML. No
+account, no cloud, no telemetry.
 
 **Website:** <https://xarhssta.github.io/stylo-releases/>
 
@@ -36,8 +36,20 @@ Pick the file for your system:
 - The AppImage needs FUSE 2; on Ubuntu 24.04 that is `sudo apt install libfuse2t64`.
 - Not there yet on Linux: spelling suggestions and page numbers in PDFs.
 
-Once installed, Stylo checks this repository for new versions when it starts and offers to install
-them, each with the same kind of file you installed. You can turn that off in Settings → General.
+### Android (beta)
+
+`Stylo_X.Y.Z_arm64.apk`, about 16 MB.
+
+- Android 11 or later, 64-bit (ARM), on a phone or tablet.
+- Open the file; Android asks once to allow installs from your browser.
+- On its first start Stylo asks for access to all files, to open and save your notes where they are.
+- It does not update itself: install a newer `.apk` over the old one. Your notes and settings stay.
+
+### Updates
+
+Once installed on Windows or Linux, Stylo checks this repository for new versions when it starts and
+offers to install them, each with the same kind of file you installed. You can turn that off in
+Settings → General.
 
 ## "Windows protected your PC"
 
@@ -46,8 +58,8 @@ every year. So on the first run, Windows SmartScreen shows *"Windows protected y
 **More info**, then **Run anyway**.
 
 To make sure the file is the one published here, compare its SHA-256 with the `.sha256` file on the
-same release page (each Linux file has one too: `sha256sum -c Stylo_X.Y.Z_amd64.deb.sha256`). In
-PowerShell, in the folder you downloaded both to:
+same release page (the Linux and Android files have one too: `sha256sum -c
+Stylo_X.Y.Z_amd64.deb.sha256`). In PowerShell, in the folder you downloaded both to:
 
 ```powershell
 Get-FileHash .\Stylo_1.0.0_x64-setup.exe -Algorithm SHA256
@@ -65,8 +77,8 @@ The two hashes must be the same (letter case does not matter). Or, in one line t
 Stylo collects nothing. The only request it makes on its own is the update check to GitHub, which
 you can turn off. "Report a bug" opens a pre-filled GitHub issue in your browser, for you to read and
 send yourself. Your documents stay where you save them; settings, unsaved drafts, version history and
-a small local error log stay in `%LOCALAPPDATA%\gr.stylo.app` on Windows and
-`~/.local/share/gr.stylo.app` on Linux.
+a small local error log stay in `%LOCALAPPDATA%\gr.stylo.app` on Windows,
+`~/.local/share/gr.stylo.app` on Linux, and the app's own storage on Android.
 
 ## Bugs and ideas
 
@@ -85,4 +97,5 @@ It holds Stylo's releases, its website (`docs/`) and its issues. The source code
 release workflows publish every version here. The permanent **updater** release holds what installed
 copies read to update themselves, `windows.json` and `linux.json` (signed with Stylo's update key),
 and the current installers under fixed names (`Stylo-Windows-setup.exe`, `Stylo-Linux.deb`,
-`Stylo-Linux.rpm`, `Stylo-Linux.AppImage`), which the website's download buttons link to.
+`Stylo-Linux.rpm`, `Stylo-Linux.AppImage`, `Stylo-Android.apk`), which the website's download buttons
+link to.

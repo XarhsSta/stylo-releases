@@ -3,10 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Stylo: δωρεάν markdown editor για Windows και Linux</title>
+    <title>Stylo: δωρεάν markdown editor για Windows, Linux και Android</title>
     <meta
       name="description"
-      content="Δωρεάν markdown editor για Windows και Linux, με ζωντανή προεπισκόπηση, προβολή γραφής, σημειώσεις και PDF. Χωρίς λογαριασμό, χωρίς telemetry."
+      content="Δωρεάν markdown editor για Windows, Linux και Android, με ζωντανή προεπισκόπηση, προβολή γραφής, σημειώσεις και PDF. Χωρίς λογαριασμό, χωρίς telemetry."
     />
     <link rel="canonical" href="https://xarhssta.github.io/stylo-releases/el/" />
     <link rel="alternate" hreflang="en" href="https://xarhssta.github.io/stylo-releases/" />
@@ -17,7 +17,7 @@
     <meta property="og:title" content="Stylo: απλώς γράψε. Τη μορφοποίηση την αναλαμβάνει το Stylo." />
     <meta
       property="og:description"
-      content="Δωρεάν markdown editor για Windows και Linux, με ζωντανή προεπισκόπηση, προβολή γραφής, σημειώσεις και PDF. Χωρίς λογαριασμό, χωρίς telemetry."
+      content="Δωρεάν markdown editor για Windows, Linux και Android, με ζωντανή προεπισκόπηση, προβολή γραφής, σημειώσεις και PDF. Χωρίς λογαριασμό, χωρίς telemetry."
     />
     <meta property="og:image" content="https://xarhssta.github.io/stylo-releases/images/og-el.jpg" />
     <meta property="og:image:width" content="1200" />
@@ -44,7 +44,7 @@
 
     <main>
       <div class="wrap hero">
-        <span class="eyebrow">Δωρεάν markdown editor για Windows και Linux</span>
+        <span class="eyebrow">Δωρεάν markdown editor για Windows, Linux και Android</span>
         <h1>Απλώς γράψε. Τη μορφοποίηση την αναλαμβάνει το Stylo.</h1>
         <p class="lead">
           Γράφεις σε απλά αρχεία <code>.md</code> με τη μορφοποιημένη σελίδα δίπλα, ή σε μια καθαρή προβολή χωρίς σύμβολα.
@@ -59,6 +59,10 @@
           <div class="download-option linux">
             <a class="download" href="#linux">Λήψη για Linux (beta)</a>
             <p class="download-note">Ubuntu, Debian, Fedora και άλλα, 64-bit · AppImage, .deb ή .rpm</p>
+          </div>
+          <div class="download-option android">
+            <a class="download" href="#android">Λήψη για Android (beta)</a>
+            <p class="download-note">Android 11 ή νεότερο · περίπου 16 MB · .apk</p>
           </div>
         </div>
         <a class="more" href="#features">Δες τι κάνει ↓</a>
@@ -150,6 +154,24 @@
             /></a>
           </article>
 
+          <article class="feature">
+            <div class="feature-text">
+              <h3>Και στο κινητό σου</h3>
+              <p>
+                Τα ίδια αρχεία <code>.md</code> σε κινητό ή tablet με Android: γράψε, μοιράσου, αποθήκευσε σε PDF και άνοιξε
+                αρχεία από το Google Drive. Είναι beta.
+              </p>
+            </div>
+            <a class="shot phone" href="../images/phone.webp"
+              ><img
+                src="../images/phone.webp"
+                width="720"
+                height="1600"
+                loading="lazy"
+                alt="Το Stylo σε κινητό Android με το θέμα Τετράδιο: μια λίστα για ταξίδι σε κίτρινο χαρτί με γραμμές."
+            /></a>
+          </article>
+
           <div class="also">
             <h3>Και ακόμα</h3>
             <ul>
@@ -188,6 +210,10 @@
               <a class="download" href="#linux">Λήψη για Linux (beta)</a>
               <p class="download-note">Ubuntu, Debian, Fedora και άλλα, 64-bit · AppImage, .deb ή .rpm</p>
             </div>
+            <div class="download-option android">
+              <a class="download" href="#android">Λήψη για Android (beta)</a>
+              <p class="download-note">Android 11 ή νεότερο · περίπου 16 MB · .apk</p>
+            </div>
           </div>
           <div class="requirements-pair">
             <div class="requirements">
@@ -208,6 +234,18 @@
               <ul>
                 <li>Ubuntu 22.04, Debian 12, Fedora 37 ή νεότερο, 64-bit</li>
                 <li>Δεν υπάρχουν ακόμα στο Linux: προτάσεις ορθογραφίας και αριθμοί σελίδων στο PDF</li>
+              </ul>
+            </div>
+            <div class="requirements android" id="android">
+              <h3>Android (beta)</h3>
+              <div class="linux-files">
+                <a href="https://github.com/XarhsSta/stylo-releases/releases/download/updater/Stylo-Android.apk"><strong>.apk</strong> · κινητά και tablet</a>
+              </div>
+              <ul>
+                <li>Android 11 ή νεότερο, 64-bit (ARM)</li>
+                <li>Άνοιξε το αρχείο. Το Android ρωτά μία φορά αν επιτρέπεις εγκαταστάσεις από τον browser σου</li>
+                <li>Στο πρώτο άνοιγμα το Stylo ζητά πρόσβαση σε όλα τα αρχεία, για να ανοίγει και να αποθηκεύει τις σημειώσεις σου εκεί που είναι</li>
+                <li>Δεν ενημερώνεται μόνο του: εγκατάστησε το νεότερο .apk πάνω στο παλιό</li>
               </ul>
             </div>
           </div>
@@ -275,8 +313,11 @@
                 <p>Ναι. Το internet χρειάζεται μόνο για να βρει νέες εκδόσεις.</p>
               </details>
               <details>
-                <summary>Υπάρχει για Mac ή Linux;</summary>
-                <p>Για Linux ναι, σε beta: δες <a href="#linux">Linux (beta)</a>. Για Mac όχι.</p>
+                <summary>Υπάρχει για Mac, Linux ή κινητό;</summary>
+                <p>
+                  Για Linux και Android ναι, σε beta: δες <a href="#linux">Linux (beta)</a> και
+                  <a href="#android">Android (beta)</a>. Για Mac και iPhone όχι.
+                </p>
               </details>
               <details>
                 <summary>Είναι ανοιχτού κώδικα;</summary>
@@ -291,14 +332,17 @@
                 <summary>Πώς ενημερώνεται;</summary>
                 <p>
                   Όταν ανοίγει, ρωτά το GitHub αν υπάρχει νέα έκδοση και σου προτείνει να την εγκαταστήσεις. Τίποτα δεν μπαίνει
-                  χωρίς να συμφωνήσεις. Ο έλεγχος κλείνει από Ρυθμίσεις → Γενικά.
+                  χωρίς να συμφωνήσεις. Ο έλεγχος κλείνει από Ρυθμίσεις → Γενικά. Στο Android, εγκατάστησε το νεότερο .apk
+                  πάνω στο παλιό.
                 </p>
               </details>
               <details>
                 <summary>Πού είναι τα δεδομένα μου;</summary>
                 <p>
                   Τα κείμενά σου είναι απλά αρχεία <code>.md</code>, όπου τα αποθηκεύεις. Ρυθμίσεις, πρόχειρα, ιστορικό εκδόσεων
-                  και ένα μικρό αρχείο σφαλμάτων είναι στο <code>%LOCALAPPDATA%\gr.stylo.app</code>. Τίποτα δεν ανεβαίνει πουθενά.
+                  και ένα μικρό αρχείο σφαλμάτων είναι στο <code>%LOCALAPPDATA%\gr.stylo.app</code>, και στο Android στον
+                  χώρο της εφαρμογής. Τίποτα δεν ανεβαίνει πουθενά, εκτός από ένα αρχείο που άνοιξες από το δικό σου Google
+                  Drive, που αποθηκεύεται εκεί.
                 </p>
               </details>
               <details>
@@ -367,8 +411,10 @@
       </div>
     </footer>
     <script>
-      // On Linux the Linux button comes first and is the main one; everywhere else, Windows.
-      if (/Linux/.test(navigator.userAgent) && !/Android/.test(navigator.userAgent)) {
+      // On Linux and on Android their own button comes first and is the main one; everywhere else, Windows.
+      if (/Android/.test(navigator.userAgent)) {
+        document.documentElement.classList.add("on-android");
+      } else if (/Linux/.test(navigator.userAgent)) {
         document.documentElement.classList.add("on-linux");
       }
     </script>
